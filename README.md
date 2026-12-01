@@ -38,19 +38,14 @@ This repository only distributes the **DSFA installers**. It does not contain so
 
 ## 설치
 
-1. [최신 릴리스](https://github.com/jesus4000/DSFA-releases/releases/latest)에서 설치 파일을 받습니다.
-
-   | 파일 | 내용 |
-   |---|---|
-   | `DSFA-<버전>-setup.exe` | 무료판 |
-   | `DSFA-Pro-<버전>-setup.exe` | Pro판 |
+1. [최신 릴리스](https://github.com/jesus4000/DSFA-releases/releases/latest)에서 설치 파일 `DSFA-<버전>-setup.exe`를 받습니다.
 
 2. 받은 파일을 실행합니다. 설치 파일은 아직 코드 서명이 되어 있지 않아 Windows가 "Windows의 PC 보호" 창을 띄울 수 있습니다. **추가 정보 → 실행**을 누르면 진행됩니다.
 3. 설치가 끝나면 **왼쪽 Shift를 두 번** 눌러 검색 상자를 엽니다.
 
 ### 받은 파일 확인 (선택)
 
-PowerShell에서 아래 값을 릴리스의 `latest.json`(무료판) 또는 `latest-pro.json`(Pro판)에 적힌 `sha256`과 비교합니다.
+PowerShell에서 아래 값을 릴리스의 `latest.json`에 적힌 `sha256`과 비교합니다.
 
 ```powershell
 (Get-FileHash "$env:USERPROFILE\Downloads\DSFA-0.1.0-beta-setup.exe" -Algorithm SHA256).Hash.ToLower()
@@ -95,11 +90,11 @@ Search by meaning is offered during setup only on PCs with a supported graphics 
 
 ### Install
 
-1. Download an installer from the [latest release](https://github.com/jesus4000/DSFA-releases/releases/latest): `DSFA-<version>-setup.exe` (free edition) or `DSFA-Pro-<version>-setup.exe` (Pro edition).
+1. Download the installer `DSFA-<version>-setup.exe` from the [latest release](https://github.com/jesus4000/DSFA-releases/releases/latest).
 2. Run it. The installers are not code-signed yet, so Windows may show "Windows protected your PC". Choose **More info → Run anyway**.
 3. Tap **left Shift twice** to open the search box.
 
-To verify a download, compare its SHA-256 with the `sha256` value in the release's `latest.json` (free) or `latest-pro.json` (Pro):
+To verify a download, compare its SHA-256 with the `sha256` value in the release's `latest.json`:
 
 ```powershell
 (Get-FileHash "$env:USERPROFILE\Downloads\DSFA-0.1.0-beta-setup.exe" -Algorithm SHA256).Hash.ToLower()
