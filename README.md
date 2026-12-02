@@ -48,7 +48,7 @@ This repository only distributes the **DSFA installers**. It does not contain so
 PowerShell에서 아래 값을 릴리스의 `latest.json`에 적힌 `sha256`과 비교합니다.
 
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\DSFA-0.1.0-beta-setup.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\DSFA-0.2.0-beta-setup.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 ## 업데이트와 제거
@@ -97,7 +97,7 @@ Search by meaning is offered during setup only on PCs with a supported graphics 
 To verify a download, compare its SHA-256 with the `sha256` value in the release's `latest.json`:
 
 ```powershell
-(Get-FileHash "$env:USERPROFILE\Downloads\DSFA-0.1.0-beta-setup.exe" -Algorithm SHA256).Hash.ToLower()
+(Get-FileHash "$env:USERPROFILE\Downloads\DSFA-0.2.0-beta-setup.exe" -Algorithm SHA256).Hash.ToLower()
 ```
 
 ### Updates and removal
